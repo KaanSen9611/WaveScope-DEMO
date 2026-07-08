@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaveScope - RF Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>WaveScope</h1>
+    <p>WaveScope is an ESP32-based RF signal strength detector designed to measure nearby 2.4 GHz radio frequency signals using the AD8317 logarithmic RF detector. The device provides real-time signal monitoring with an OLED display, visual LED indicators, and an audible buzzer alert.</p>
+</header>
+
+<section>
+    <p>The physical prototype of WaveScope is currently not assembled yet, so an IRL demonstration video is not available at this stage. However, I have completed the software development, hardware planning, component selection, and wiring diagram. This demo page showcases the current progress of the project, including the design documentation, technical details, and implementation plans. The next step is building and testing the physical prototype.</p>
+</section>
+
+<section>
+    <h2>Features</h2>
+    <ul>
+        <li>Real-time RF signal detection</li>
+        <li>Approximate signal strength displayed in dBm</li>
+        <li>Adjustable detection threshold using a potentiometer</li>
+        <li>OLED interface with live status information</li>
+        <li>Three-level LED signal indicator (Green / Yellow / Red)</li>
+        <li>Audible buzzer alerts</li>
+        <li>ESP32-based firmware written in Arduino IDE</li>
+    </ul>
+</section>
+
+
+<section>
+    <h2>Hardware</h2>
+    <ul>
+        <li>ESP32-WROOM-32D</li>
+        <li>AD8317 RF Logarithmic Detector</li>
+        <li>SSD1306 128×64 OLED Display</li>
+        <li>10K Potentiometer</li>
+        <li>Passive Buzzer</li>
+        <li>Green LED</li>
+        <li>Yellow LED</li>
+        <li>Red LED</li>
+        <li>2.4 GHz SMA Antenna</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Software</h2>
+    <p>
+        The firmware is written in Arduino IDE and provides:
+
+         - RF signal acquisition
+         - Voltage calculation
+         - Approximate dBm estimation
+         - Adjustable sensitivity
+         - OLED user interface
+         - LED status control
+         - Buzzer alerts
+    </p>
+</section>
+
+<section>
+    <h2>How It Works?</h2>
+    <p>The AD8317 detects RF energy received by the SMA antenna.</p>
+    <p>The ESP32 reads the detector output through its ADC.</p>
+    <p>The measured voltage is converted into an approximate dBm value.</p>
+    <p>The OLED displays signal information in real time.</p>
+    <p>The potentiometer adjusts the alert threshold.</p>
+    <p>LEDs and the buzzer provide visual and audible feedback when the threshold is exceeded.</p>
+</section>
+
+<section>
+    <h2>Wiring Diagram</h2>
+    <img src="Wave Scope Wiring Diagram.png">
+</section>
+
+<section>
+    <h2>Prototype</h2>
+    <img src="WaveScopeFinal.png">
+</section>
+
+<section>
+    <h2>Documentation</h2>
+    <a href="https://github.com/KaanSen9611/WaveScope" target="_blank">
+        View GitHub Repository
+    </a>
+</section>
+
+
+<footer>
+    <p>Created by Kaan</p>
+</footer>
+
+</body>
+</html>

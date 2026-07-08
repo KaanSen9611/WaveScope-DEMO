@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background: #111;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px 0;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+section {
+    background: #1c1c1c;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+a {
+    color: #4da6ff;
+}
+
+footer {
+    text-align: center;
+    opacity: 0.7;
+}
